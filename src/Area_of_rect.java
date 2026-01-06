@@ -9,5 +9,7 @@ public class Area_of_rect {
 
         System.out.println("Perimeter of rectange is "  + perimeter);
 
+        System.out.println("Perimeter of rectange is "  + perimeter);
+
     }
 }
